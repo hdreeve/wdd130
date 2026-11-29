@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Rapids White Water Rafting for information about rafting adventures, reservations, and customer questions.">
+    <meta name="author" content="Hayden Dee Reeve">
+    <title>Contact Us | Rapids White Water Rafting</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.jpeg" alt="White Water Rafting Company Logo">
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+
+        <section class="contact-info">
+            <h2>Company Information</h2>
+
+            <div class="contact-details">
+                <p><strong>Address:</strong> 123 River Road, Moab, UT 84532</p>
+
+                <p><strong>Phone:</strong> (435) 555-0147</p>
+
+                <p><strong>Email:</strong> info@rapidsrafting.example</p>
+            </div>
+
+            <iframe class="google-map" src="https://www.google.com/maps?q=Colorado+River,+Moab,+Utah&output=embed" title="Map showing the Colorado River in Moab, Utah" loading="lazy" allowfullscreen>
+            </iframe>
+        </section>
+
+        <section class="contact-form">
+            <h2>Send Us a Message</h2>
+
+            <form>
+                <div class="form-item">
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+
+                <div class="form-item">
+                    <label for="user-email">Email Address:</label>
+                    <input type="email" id="user-email" name="user-email" required>
+                </div>
+
+                <fieldset>
+                    <legend>Purpose of Message:</legend>
+
+                    <label for="general">
+                        <input type="radio" id="general" name="purpose" value="general" required>
+                        General Inquiry
+                    </label>
+
+                    <label for="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
+                        Reservation Question
+                    </label>
+
+                    <label for="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <div class="form-item">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <div class="form-item">
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        Please subscribe me to the monthly newsletter
+                    </label>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <section class="employee-profiles">
+            <h2>Meet Our Team</h2>
+
+            <figure>
+                <img src="images/employee1.jpg" alt="Portrait of our operations manager">
+                <figcaption>Operations Manager</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/employee2.jpg" alt="Portrait of our head rafting guide">
+                <figcaption>Head Rafting Guide</figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/employee3.jpg" alt="Portrait of our safety coordinator">
+                <figcaption>Safety Coordinator</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Rapids White Water Rafting | Hayden Dee Reeve</p>
+
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Visit us on Facebook">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Visit us on Instagram">
+            </a>
+
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="Visit us on LinkedIn">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
