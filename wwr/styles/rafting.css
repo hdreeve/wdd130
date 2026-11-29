@@ -304,6 +304,25 @@ main:has(.contact-info) > h1 {
         grid-template-columns: 1fr;
     }
 
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 10px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        padding: 8px 10px;
+    }
+
     main:has(.contact-info) > h1,
     .contact-info,
     .contact-form,
